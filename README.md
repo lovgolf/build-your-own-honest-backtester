@@ -6,6 +6,7 @@ A backtest is honest when it is *harder* on your idea than the real market would
 
 ![license](https://img.shields.io/badge/license-MIT-green)
 ![python](https://img.shields.io/badge/python-3.10%2B-blue)
+[![tests](https://github.com/lovgolf/build-your-own-honest-backtester/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/lovgolf/build-your-own-honest-backtester/actions/workflows/tests.yml)
 
 ## The chapters
 
